@@ -1,0 +1,5 @@
+{
+  "name": "AIR book",
+  "description": "A brutalist social platform for the bold.",
+  "requestFramePermissions": ["camera", "microphone"]
+}
